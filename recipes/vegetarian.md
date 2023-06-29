@@ -1,7 +1,7 @@
 # Vegetarian
 
-[Root](/root.md)
+[Root](./root.md)
 
-[Recipes](/recipes.md)
+[Recipes](./recipes.md)
 
-[Test](/root/test.md)
+[Test](./root/test.md)
